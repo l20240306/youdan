@@ -34,7 +34,7 @@ window.YOUDAN_LATEST = {
   notice: {
 
     // 开关：true 会弹，false 不弹。不想发公告就改成 false。
-    enabled: true,
+    enabled: false,
 
     // 公告编号：每次发新公告改一下（建议用日期），改了才会重新弹。
     id: "n20261205-1",
