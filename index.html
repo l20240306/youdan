@@ -199,6 +199,10 @@
   }
 
   window.__renderChangelog = function (d) {
+    if (d && d.url) {
+      var dl = document.getElementById('dl');
+      if (dl) dl.href = d.url;
+    }
     if (!d || !d.versionName) { box.innerHTML = fallback; return; }
 
     var h = '<div style="font-size:13px;color:#8a93a6;margin-bottom:8px;">当前版本 ' +
